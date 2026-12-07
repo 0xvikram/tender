@@ -98,7 +98,11 @@ function Pay({ bill }: { bill: Bill }) {
           <Text style={st.title}>{money(bill.amount, bill.fiat)} to {bill.label}</Text>
           <CoinDrop from={q?.symbol ?? 'SOL'} image={q?.image} play to={gotSol ? 'SOL' : 'USDC'} />
           <Slip>
-            <SlipRow left="You paid" right={q?.payAmount != null ? `${tokenAmount(q.payAmount)} ${q.symbol}` : '—'} strong />
+            <SlipRow
+              left="You paid"
+              right={gotSol ? `${tokenAmount(Number(step.received!.amount) / 1e9)} SOL` : q?.payAmount != null ? `${tokenAmount(q.payAmount)} ${q.symbol}` : '—'}
+              strong
+            />
             <SlipRow
               left="Shop got"
               right={gotSol ? `${tokenAmount(Number(step.received!.amount) / 1e9)} SOL` : `${(Number(step.received?.amount ?? bill.usdcMicro) / 1e6).toFixed(2)} USDC`}
