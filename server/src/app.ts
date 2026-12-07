@@ -133,3 +133,16 @@ app.get('/status', async (c) => {
   }
   return c.json(await paymentStatus(invoice, lamports))
 })
+
+// Vercel detects Hono and serves this module directly. Vercel routes `/` to this function before
+// its static files, so pass the static home page (public/index.html) through from the CDN.
+const site = new Hono()
+site.get('/', async (c) => {
+  const page = await fetch(new URL('/index.html', c.req.url))
+  return new Response(page.body, {
+    status: page.status,
+    headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300' },
+  })
+})
+site.route('/', app)
+export default site

@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tender · Take any token. Get paid exactly.</title>
+  <meta name="description" content="Tender turns an Android phone into a till. The shop prices in its own money, the customer pays with any Solana token, and the shop receives the exact amount in USDC. Prices by CoinGecko.">
+  <meta property="og:title" content="Tender · Take any token. Get paid exactly.">
+  <meta property="og:description" content="A till for Solana Seeker: price in your own money, take any token, receive exact USDC. Every token checked against CoinGecko before anyone signs.">
+  <meta property="og:image" content="https://tender-api-ten.vercel.app/icon.png">
+  <meta name="theme-color" content="#0E3B2C">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/YoungSerif-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/SplineSansMono-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="enamel">
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="/" aria-label="Tender home">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="30" r="20" fill="#C9A227" stroke="#E6CC6A" stroke-width="4"/><path d="M23 22h18M32 22v18" stroke="#1C1A16" stroke-width="4.5" stroke-linecap="round"/></svg>
+        Tender
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#how">How it works</a>
+        <a href="#check">Safety check</a>
+        <a href="#faq">FAQ</a>
+        <a class="keep" href="/privacy">Privacy</a>
+      </nav>
+    </div>
+
+    <div class="hero" id="main">
+      <div>
+        <div class="label"><b>For Solana Seeker</b> · Prices by CoinGecko</div>
+        <h1>Take any token.<br>Get paid <span class="mark">exactly.<svg viewBox="0 0 200 16" preserveAspectRatio="none" aria-hidden="true"><path d="M3 11 C 50 3, 120 3, 197 9" stroke="#C9A227" stroke-width="5" fill="none" stroke-linecap="round"/></svg></span></h1>
+        <p class="lede">Tender turns a phone into a till. The shop types a price in its own money. The customer pays with any token in their wallet. The shop receives the exact amount in USDC.</p>
+        <div class="cta">
+          <span class="btn btn-brass" role="link" aria-disabled="true">APK ready for judging · 14 Dec</span>
+          <a class="btn btn-line" href="#how">See how it works</a>
+        </div>
+        <p class="fine">Android · Mobile Wallet Adapter · Swaps by Jupiter</p>
+      </div>
+
+      <div class="till" id="till" aria-label="A bill prints from the till, a BONK coin drops into the tray and comes out as USDC." role="img">
+        <div class="slip-wrap">
+          <div class="slip">
+            <div class="shop">Chai stall</div>
+            <div class="row big"><span>Bill</span><span>₹500.00</span></div>
+            <div class="row"><span>Shop receives</span><span>5.39 USDC</span></div>
+            <div class="rule"></div>
+            <div class="row"><span>Paid with</span><span>2,787,054 BONK</span></div>
+            <div class="row"><span>Check</span><span>clear · 0.3% gap</span></div>
+            <div class="stamp">PAID</div>
+          </div>
+        </div>
+        <div class="till-body">
+          <span class="rivet" style="left:12px;top:12px"></span><span class="rivet" style="right:12px;top:12px"></span>
+          <div class="till-keys" aria-hidden="true"><span>7</span><span>8</span><span>9</span><span>₹</span><span>4</span><span>5</span><span>6</span><span>$</span></div>
+          <div class="tray"><i></i></div>
+        </div>
+        <div class="tray-amount">+5.39 USDC</div>
+        <div class="coin" aria-hidden="true"><div class="coin-in"><div class="face">BONK</div><div class="face back">USDC</div></div></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="band" aria-label="In one line">
+  <div class="wrap">
+    <p class="big">The shop prices in rupees. The customer pays in BONK. The shop gets <em>exactly 5.39 USDC.</em></p>
+    <p class="src">A live quote from Tender’s API on 7 Dec 2026: a ₹500 bill at CoinGecko’s rate (1 USDC = ₹92.70), paid with 2,787,054 BONK through Jupiter (Whirlpool → PancakeSwap).</p>
+  </div>
+</section>
+
+<section class="block paperground" id="how">
+  <div class="wrap">
+    <div class="label"><b>How it works</b> · three steps at the counter</div>
+    <h2>One price. Any token. Exact change.</h2>
+    <div class="strip rise">
+      <div class="step">
+        <svg viewBox="0 0 48 48" fill="none" stroke="#1C1A16" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="8" y="16" width="32" height="24" rx="4"/><path d="M14 16v-6h20v6M15 24h4M22 24h4M29 24h4M15 31h4M22 31h4M29 31h4"/></svg>
+        <div class="n">01</div>
+        <h3>Ring it up</h3>
+        <p>The shop types the price in rupees, dollars, euros, naira or pesos. Tender converts it at CoinGecko’s live rate and shows a code.</p>
+      </div>
+      <div class="step">
+        <svg viewBox="0 0 48 48" fill="none" stroke="#1C1A16" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="13" y="5" width="22" height="38" rx="4"/><path d="M19 37h10M18 16l4 4 8-8"/></svg>
+        <div class="n">02</div>
+        <h3>Check, then pay</h3>
+        <p>The customer scans and sees what the bill costs in each token they hold, with a plain verdict: clear, caution or blocked.</p>
+      </div>
+      <div class="step">
+        <svg viewBox="0 0 48 48" fill="none" stroke="#1C1A16" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="24" cy="18" r="10"/><path d="M8 38h32M12 32h24M24 13v10M20 18h8"/></svg>
+        <div class="n">03</div>
+        <h3>Exact change</h3>
+        <p>One signature swaps the token through Jupiter and drops exactly the bill’s USDC into the shop’s account. The shop’s phone prints the receipt when it confirms.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block enamel deep" id="check">
+  <div class="wrap check-grid">
+    <div>
+      <div class="label"><b>Safe to pay with?</b> · before anyone signs</div>
+      <h2>Every token gets checked against CoinGecko.</h2>
+      <p class="intro">Tender compares the swap price with CoinGecko’s market price, measures how deep the token’s market is, and reads its on-chain risk signals: who can still mint or freeze it, how concentrated its holders are, and CoinGecko’s trust score.</p>
+      <ul class="rules">
+        <li><span class="chip ok">CLEAR</span>Within 2% of market price, enough liquidity, no red flags.</li>
+        <li><span class="chip warn">CAUTION</span>2–6% over market, a thin pool, or mint and freeze powers. You read it, then decide.</li>
+        <li><span class="chip block">BLOCKED</span>More than 6% over market, no route, or under $10k in the deepest pool.</li>
+      </ul>
+    </div>
+    <div>
+      <div class="card rise">
+        <div class="small">YOU PAY</div>
+        <div class="pay">2,787,054 BONK</div>
+        <div class="small">Chai stall gets exactly 5.39 USDC</div>
+        <div class="verdict">CLEAR</div>
+        <ul>
+          <li><b>✓</b>Rate within 0.3% of CoinGecko’s market price.</li>
+          <li><b>✓</b>$190k in the deepest pool.</li>
+        </ul>
+        <div class="meta"><span>Route</span><span>Whirlpool → PancakeSwap</span></div>
+        <div class="src">PRICES BY COINGECKO</div>
+      </div>
+      <span class="sample">Sample: the live check for a ₹500 bill paid in BONK, 7 Dec 2026.</span>
+    </div>
+  </div>
+</section>
+
+<section class="block paperground" id="proof">
+  <div class="wrap proof">
+    <div>
+      <div class="label"><b>It already works</b></div>
+      <h2>A real payment, on chain.</h2>
+      <p class="intro">Signed in Solana Mobile’s test wallet on Android, matched by the shop’s phone through the memo, and confirmed on Solana devnet. Devnet has no swap markets, so there the shop takes SOL or devnet USDC. On mainnet the same flow swaps through Jupiter; we have run those swaps in simulation against live markets.</p>
+    </div>
+    <div class="tx rise">
+      <div class="row"><span class="k">Bill</span><span class="v">₹100.00 · Chai stall</span></div>
+      <div class="row"><span class="k">Shop received</span><span class="v">0.017448 SOL</span></div>
+      <div class="row"><span class="k">Memo</span><span class="v">tender:76049286bca7</span></div>
+      <div class="row"><span class="k">Network</span><span class="v">Solana devnet · finalized</span></div>
+      <div class="row"><span class="k">Transaction</span><span class="v">Cty38qtb…ZVaw</span></div>
+      <a class="btn btn-line" href="https://explorer.solana.com/tx/Cty38qtbF797M8YEFMPRxiMp34enEBw2Ady9ARgG2mhKJBZ46WdVWxoRpfjGmuViTkoE34JRkHP9B9NSKTbZVaw?cluster=devnet" rel="noopener" target="_blank">View on Solana Explorer ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="block enamel" id="who">
+  <div class="wrap">
+    <div class="label"><b>Who it’s for</b></div>
+    <h2>Every counter where crypto and cash meet.</h2>
+    <p class="intro">People hold dozens of tokens. Shops want one stable dollar and no surprises. Tender stands at the counter between them, at a tea stall in Mumbai, a market in Lagos or a café in Lisbon.</p>
+    <div class="who">
+      <div class="tag rise">
+        <svg viewBox="0 0 40 40" fill="none" stroke="#E6CC6A" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 15l3-8h24l3 8M5 15h30v4a5 5 0 0 1-10 0 5 5 0 0 1-10 0 5 5 0 0 1-10 0zM8 22v12h24V22"/></svg>
+        <h3>Small shops</h3>
+        <p>Price in your own money. Receive USDC only. Never hold a token you didn’t choose.</p>
+      </div>
+      <div class="tag rise">
+        <svg viewBox="0 0 40 40" fill="none" stroke="#E6CC6A" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="11" y="4" width="18" height="32" rx="4"/><circle cx="20" cy="18" r="5"/></svg>
+        <h3>Customers</h3>
+        <p>Spend the token you already hold, and see whether it’s a fair trade before you sign.</p>
+      </div>
+      <div class="tag rise">
+        <svg viewBox="0 0 40 40" fill="none" stroke="#E6CC6A" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M8 30l8-8 6 6 10-12M26 16h6v6"/></svg>
+        <h3>Long-tail tokens</h3>
+        <p>A token with a real market becomes spendable anywhere Tender runs, checked against CoinGecko first.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block paperground" id="faq">
+  <div class="wrap">
+    <div class="label"><b>FAQ</b></div>
+    <h2>Questions at the counter</h2>
+    <div class="faq">
+      <details><summary><span class="n">01</span>Does the shop need to hold crypto?<span class="plus">+</span></summary><p>Only a Solana wallet to receive USDC. The shop never holds the customer’s token: the swap happens inside the customer’s transaction.</p></details>
+      <details><summary><span class="n">02</span>Who pays for the swap?<span class="plus">+</span></summary><p>The customer. Their wallet pays the swap and the network fee, and the check card shows the full token amount before they sign.</p></details>
+      <details><summary><span class="n">03</span>What if the price moves while I’m paying?<span class="plus">+</span></summary><p>Tender asks Jupiter for an exact-output swap. The shop’s amount is fixed, and the customer’s side can move by at most 0.5% before the swap refuses to run.</p></details>
+      <details><summary><span class="n">04</span>Can someone pay with a scam token?<span class="plus">+</span></summary><p>Tender blocks tokens with no route, too little liquidity, or a swap price more than 6% from CoinGecko’s, and it warns about mint or freeze powers and concentrated holders.</p></details>
+      <details><summary><span class="n">05</span>Does Tender hold my money?<span class="plus">+</span></summary><p>No. Payment goes straight from the customer’s wallet to the shop’s USDC account in one transaction. Tender only builds that transaction for the customer’s wallet to sign.</p></details>
+      <details><summary><span class="n">06</span>Which wallets work?<span class="plus">+</span></summary><p>Tender signs through Mobile Wallet Adapter, the Android standard that Phantom, Solflare and the Seeker’s wallet support. A shop’s code is also a standard Solana Pay request.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer class="enamel deep">
+  <div class="wrap">
+    <div class="receipt">
+      <div class="t">Tender</div>
+      <div class="c">Take any token. Get paid exactly.</div>
+      <div class="rule"></div>
+      <div class="row"><span>Prices</span><span>CoinGecko</span></div>
+      <div class="row"><span>Swaps</span><span>Jupiter</span></div>
+      <div class="row"><span>Built for</span><span>Solana Seeker</span></div>
+      <div class="row"><span>API</span><a href="/api/health">status</a></div>
+      <div class="row"><span>Privacy</span><a href="/privacy">read</a></div>
+      <div class="rule"></div>
+      <div class="c">Made for the CoinGecko × Superteam Long Tail hackathon · Dec 2026</div>
+      <div class="bar" aria-hidden="true"></div>
+    </div>
+    <p class="bottom">Thank you for shopping.</p>
+  </div>
+</footer>
+
+<script src="/site.js" defer></script>
+</body>
+</html>

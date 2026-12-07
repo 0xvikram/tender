@@ -1,5 +1,6 @@
 // Client for the Tender API. The API holds the CoinGecko key; the app holds no secrets.
-export const API_URL = (process.env.EXPO_PUBLIC_API_URL ?? 'http://localhost:8787').replace(/\/$/, '')
+// Live API by default; set EXPO_PUBLIC_API_URL=http://localhost:8787 to use a local server.
+export const API_URL = (process.env.EXPO_PUBLIC_API_URL ?? 'https://tender-api-ten.vercel.app').replace(/\/$/, '')
 
 export type Cluster = 'devnet' | 'mainnet'
 export const clusterOf = (id: string): Cluster => (id.includes('mainnet') ? 'mainnet' : 'devnet')

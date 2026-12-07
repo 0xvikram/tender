@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy · Tender</title>
+  <meta name="description" content="What Tender collects (almost nothing), what it sends to CoinGecko, Jupiter and Solana, and what it never touches.">
+  <meta name="theme-color" content="#0E3B2C">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="paperground">
+<header class="enamel">
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="/" aria-label="Tender home">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="30" r="20" fill="#C9A227" stroke="#E6CC6A" stroke-width="4"/><path d="M23 22h18M32 22v18" stroke="#1C1A16" stroke-width="4.5" stroke-linecap="round"/></svg>
+        Tender
+      </a>
+      <nav class="nav" aria-label="Main"><a class="keep" href="/">Home</a></nav>
+    </div>
+  </div>
+</header>
+<main class="doc">
+  <div class="label"><b>Privacy</b> · last updated 7 December 2026</div>
+  <h1>What Tender knows about you</h1>
+  <p>Very little, by design. Tender has no accounts, no sign-up, no analytics, no ads and no tracking cookies.</p>
+
+  <h2>What the app sends to our server</h2>
+  <ul>
+    <li><b>Your public wallet address</b>, so the server can read your token balances from Solana and build the payment transaction for your wallet to sign.</li>
+    <li><b>The bill</b>: the shop’s public wallet address, the amount, the currency, the shop name it typed and a short random reference.</li>
+    <li><b>The token you choose to pay with</b>, so the server can quote it and check it.</li>
+  </ul>
+  <p>The server does not keep a database of payments or people. Our hosting provider, Vercel, keeps short-lived request logs, as any web host does.</p>
+
+  <h2>What we never touch</h2>
+  <p>Your private keys and seed phrase stay in your wallet app. Tender cannot move money: every payment is a transaction your wallet shows you and you sign. Tender never holds funds.</p>
+
+  <h2>Who else sees what</h2>
+  <ul>
+    <li><b>CoinGecko</b> (prices, token data, and GeckoTerminal on-chain data): token addresses and currency names. No wallet addresses.</li>
+    <li><b>Jupiter</b> (swap quotes and instructions on mainnet): the token, the amount, your public wallet address and the shop’s USDC account, as needed to build the swap.</li>
+    <li><b>Solana RPC providers</b>: public wallet addresses, to read balances and confirm payments.</li>
+    <li><b>The Solana blockchain</b>: payments are public. A payment shows your wallet address, the shop’s address, the amounts and the memo <code>tender:&lt;reference&gt;</code>, as every Solana transaction does.</li>
+  </ul>
+
+  <h2>On the phone</h2>
+  <p>The app stores the shop name and currency you choose, and your wallet app remembers that you connected Tender. The camera is used only to read a shop’s code; no pictures are saved or sent.</p>
+
+  <h2>Questions</h2>
+  <p>Tender is a hackathon project built in December 2026. Ask about privacy through the project’s submission page for the CoinGecko × Superteam Long Tail hackathon.</p>
+  <p><a href="/">← Back to Tender</a></p>
+</main>
+</body>
+</html>
