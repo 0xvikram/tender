@@ -8,7 +8,7 @@ import type { PropsWithChildren, ReactNode } from 'react'
 
 import { ClusterProvider, useAppCluster } from '@/features/cluster/data-access/cluster-provider'
 import { createClusterProps } from '@/features/cluster/data-access/create-cluster-props'
-import { ShellUiThemeStatusBar } from '@/features/shell/ui/shell-ui-theme-status-bar'
+import { C } from '@/features/tender/theme'
 
 const identity: AppIdentity = { name: 'Tender', uri: 'tender://tender' }
 const queryClient = new QueryClient()
@@ -33,9 +33,8 @@ function AppWalletProviders({ children }: PropsWithChildren) {
 
   return (
     <MobileWalletProvider cluster={cluster} identity={identity}>
-      <View className="flex-1 bg-white dark:bg-black">
+      <View style={{ backgroundColor: C.enamel, flex: 1 }}>
         {children}
-        <ShellUiThemeStatusBar />
       </View>
     </MobileWalletProvider>
   )
