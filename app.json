@@ -10,8 +10,9 @@
       "blockedPermissions": [
         "android.permission.SYSTEM_ALERT_WINDOW"
       ],
-      "package": "com.anonymous.tender",
-      "predictiveBackGestureEnabled": false
+      "package": "app.tender.pay",
+      "predictiveBackGestureEnabled": false,
+      "versionCode": 1
     },
     "experiments": {
       "reactCompiler": true,
@@ -58,6 +59,7 @@
     "web": {
       "favicon": "./assets/images/favicon.png",
       "output": "static"
-    }
+    },
+    "version": "1.0.0"
   }
 }
