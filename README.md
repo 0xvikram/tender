@@ -21,7 +21,7 @@ Tender never holds funds and never sees a private key. The CoinGecko key lives o
 
 ## Try it (judges)
 
-1. Install the APK from the [latest release](../../releases/latest).
+1. Install the APK: [tender-1.0.0.apk](https://github.com/0xvikram/tender/releases/download/v1.0.0/tender-1.0.0.apk) (54 MB, arm64; [release notes](https://github.com/0xvikram/tender/releases/tag/v1.0.0)).
 2. You need a Mobile Wallet Adapter wallet on the same phone: Phantom, Solflare, Seed Vault on Seeker, or Solana Mobile's test wallet ([fakewallet](https://github.com/solana-mobile/mobile-wallet-adapter/releases)).
 3. The app starts on **devnet** (toggle at the top). Fund the wallet from https://faucet.solana.com.
 4. **Shop side:** type an amount, pick a currency and tap **Charge**. A QR bill appears.
@@ -32,6 +32,7 @@ Devnet has no swap markets, so on devnet the shop takes SOL (worth the bill at C
 ## Proof
 
 - A real devnet payment through the live API, signed in Solana Mobile's test wallet on Android: a €2.00 bill paid with 0.035537 SOL, memo `tender:3611fc691dec`, [transaction](https://explorer.solana.com/tx/24bej8NLJxy164YeSRHgvUtY7En8Q8kZeKhhwVhSJ6wViTLytZsabtBa3uqZwoPe4fn5QMfonXvK7qRN84yXYLiL?cluster=devnet) (finalized).
+- The same flow from the signed release APK (14 Dec 2026): a €1.50 bill paid with 0.028389 SOL, [transaction](https://explorer.solana.com/tx/5weA71W3UQgmnUx6K64SjYMUJ4fgoRug2sqsR1z9N6p5sZMLZDE2XLZHgvcr6aixSzWJfCjgVutifATPZyEsKNqb?cluster=devnet) (finalized).
 - An earlier one: a ₹100 bill paid with 0.017448 SOL, [transaction](https://explorer.solana.com/tx/Cty38qtbF797M8YEFMPRxiMp34enEBw2Ady9ARgG2mhKJBZ46WdVWxoRpfjGmuViTkoE34JRkHP9B9NSKTbZVaw?cluster=devnet).
 - A live mainnet check (7 Dec 2026): a €5 bill is 5.44 USDC, payable with 2,818,140 BONK via Whirlpool → PancakeSwap. Verdict clear: 0.1% from CoinGecko's price, $189k in the deepest pool.
 
